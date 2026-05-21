@@ -1,0 +1,96 @@
+{
+  "devnet": {
+    "access-list": {
+      "codeHash": "0xb99d1a51b0c7f9edc3fb0a74a21d732c0a8d4180f2b3a75f72fe74c6619a8e41",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x0c526d6f10e56f0211b83744b227d21af53a187c5e80414944ed93dafdb90adb",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    },
+    "always_success": {
+      "codeHash": "0xe683b04139344768348499c23eb1326d5a52d6db006c0d2fece00a831f3660d7",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x5780bbe25d484eac703f640e0071b64a4a0544ad6d0583d5c045c22f448ec347",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    },
+    "sudt": {
+      "codeHash": "0xe74fc387546006e16b0d8845d96c58f345480532412fc53a244a6cd15ccfb3ea",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x7cbf5ae8c2f8b3cc667d0adf7eced17e35f9419c284c1cfce19810fe529bd43a",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    },
+    "sudt-meta": {
+      "codeHash": "0xe8b0ebee152d164bd0ef5b91eeeb63a89b9e6a3918f89b6a93c664dbf4fe5f96",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x43ea16384649233249505360031219a4c80c169e8f9dce726da86943af40e3e1",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    },
+    "xudt": {
+      "codeHash": "0x5af7f0a13825d7b19d62102bf147af2ae557f6bb7f97f3522cb917e4d4a4f17e",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x35ee900be194c5f50c2f0cd252eb2ca2db48b4b97842405bc2f47f2c0d8cf7c3",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    },
+    "xudt-meta": {
+      "codeHash": "0x2cce2ed8e316fbfc4655e3763fa1835f066e4c4e0ad7df52d9c8c98519be6dec",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x0231686c848d8103e054bbe0701ac2ea901ec7f2083ea5fdc48c18096ef3dcbb",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    }
+  },
+  "testnet": {},
+  "mainnet": {}
+}

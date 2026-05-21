@@ -12,6 +12,7 @@
     "deploy": "node scripts/deploy.js",
     "deploy:build": "run-s build deploy",
     "deploy:debug": "run-s build:debug deploy",
+    "demo:devnet:standard-udt": "node scripts/standard-udt-devnet-demo.cjs",
     "test": "run-s build test:only",
     "test:only": "jest",
     "add-contract": "node scripts/add-contract.js",

@@ -1,0 +1,8 @@
+[package]
+name = "udt-encoder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+hex = "0.4"
+standard-udt-types = { path = "../ckb-standard-udt-contracts/lib/types" }
