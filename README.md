@@ -23,7 +23,7 @@
 
 ## 目录说明
 
-```
+```text
 standard-udt-demo-app/
 ├── scripts/
 │   └── standard-udt-devnet-demo.cjs   # 一键执行 demo（核心）
@@ -52,14 +52,14 @@ standard-udt-demo-app/
 pnpm install
 ```
 
-2. 启动干净 devnet
+1. 启动干净 devnet
 
 ```bash
 offckb clean -d
 offckb node --network devnet
 ```
 
-3. 部署标准合约（在另一个终端执行）
+1. 部署标准合约（在另一个终端执行）
 
 ```bash
 cd /Users/retric/Desktop/standard-udt-contract-suite-demo-20260521
@@ -73,7 +73,7 @@ offckb deploy --yes --network devnet --target devnet-deploy-target --output devn
 cp /Users/retric/Desktop/standard-udt-contract-suite-demo-20260521/devnet-deployment/scripts.json ./deployment/devnet-scripts.json
 ```
 
-4. 执行一键 demo
+1. 执行一键 demo
 
 ```bash
 pnpm run demo:devnet:standard-udt
